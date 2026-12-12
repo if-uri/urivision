@@ -8,4 +8,5 @@ Native governance tickets are allocated with project/new-ticket.sh.
 | **ticket-001** | [`README.md`](./ticket-001/README.md) | - | - | - | - | - |
 | **ticket-002** | [`README.md`](./ticket-002/README.md) | - | - | - | - | - |
 | **ticket-003** | [`README.md`](./ticket-003/README.md) | - | - | - | - | - |
+| **ticket-004** | [`README.md`](./ticket-004/README.md) | - | - | - | - | - |
 <!-- AUTO:TICKET_INDEX:END -->
